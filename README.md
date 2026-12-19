@@ -25,14 +25,6 @@ skills/muse-active-learning/
     └── 방법.md               # 메모리에 저장할 방법 목록 템플릿
 ```
 
-## Muse AI QQ 그룹 (2,000명 규모)
-
-「Muse | AI黑科技分享」 QQ 그룹 번호는 **`603224798`**입니다. QQ에서 아래 QR 코드를 스캔하거나 그룹 번호를 검색해 가입할 수 있습니다.
-
-가입 신청 시 비고란에 **GitHub**라고 적어 주세요.
-
-<a href="assets/muse-ai-qq-group.jpg"><img src="assets/muse-ai-qq-group.jpg" alt="QQ 그룹 603224798 가입용 QR 코드" width="280"></a>
-
 ## 감사의 말
 
 [@HoneyBiu](https://x.com/HoneyBiu)의 글 [Muse가 능동적으로 학습하게 하기](https://x.com/HoneyBiu/status/2129199357215793307)에서 아이디어를 얻었습니다. [원본 저장소](https://github.com/shuo4476-ship-it/muse-active-learning)는 이 아이디어를 바로 설치할 수 있는 스킬로 정리했습니다.
